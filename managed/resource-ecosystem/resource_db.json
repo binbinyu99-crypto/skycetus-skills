@@ -1,0 +1,820 @@
+{
+  "version": "1.0.0",
+  "last_scan": "2026-06-02 08:36:08",
+  "gpu": {
+    "model": "NVIDIA GeForce RTX 5080",
+    "vram_total_gb": 15.9,
+    "vram_used_gb": 0.6,
+    "vram_free_gb": 15.0,
+    "driver_version": "591.86"
+  },
+  "ollama": {
+    "endpoint": "http://localhost:11434",
+    "loaded": [],
+    "cached": [
+      {
+        "name": "qwen3:14b",
+        "size_gb": 8.6,
+        "last_used": "2026-05-08"
+      },
+      {
+        "name": "qwen3:30b-a3b",
+        "size_gb": 17.3,
+        "last_used": "2026-05-08"
+      },
+      {
+        "name": "qwen3:8b",
+        "size_gb": 4.9,
+        "last_used": "2026-04-30"
+      },
+      {
+        "name": "gemma4:26b",
+        "size_gb": 16.8,
+        "last_used": "2026-04-28"
+      }
+    ],
+    "status": "running"
+  },
+  "python": {
+    "version": "Python 3.12.9",
+    "ai_packages": [
+      "torch 2.12.0",
+      "openai 2.32.0",
+      "anthropic 0.96.0",
+      "fastapi 0.136.0",
+      "numpy 2.3.5",
+      "pandas 3.0.2",
+      "flask 3.1.3",
+      "uvicorn 0.45.0",
+      "paramiko 4.0.0"
+    ]
+  },
+  "skills": [
+    {
+      "name": "01-保险规划专家",
+      "slug": "01-保险规划专家",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\01-保险规划专家",
+      "description": ""
+    },
+    {
+      "name": "08-数据库专家",
+      "slug": "08-数据库专家",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\08-数据库专家",
+      "description": ""
+    },
+    {
+      "name": "agent-external-memory",
+      "slug": "agent-external-memory",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\agent-external-memory",
+      "description": ">"
+    },
+    {
+      "name": "amazon-seller-toolkit",
+      "slug": "amazon-seller-toolkit",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\amazon-seller-toolkit",
+      "description": ">"
+    },
+    {
+      "name": "another-them",
+      "slug": "another_them",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\another_them",
+      "description": "|"
+    },
+    {
+      "name": "bdpan-storage",
+      "slug": "bdpan-storage",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\bdpan-storage",
+      "description": ">-"
+    },
+    {
+      "name": "bi-report-auto",
+      "slug": "bi-report-auto",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\bi-report-auto",
+      "description": "BI 数据报表自动生成。BI 数据报表自动生成 - 报表模板设计、数据自动刷新、定时发送 This skill should be used when the user asks about BI 数"
+    },
+    {
+      "name": "cloud-upload-backup",
+      "slug": "cloud-upload-backup",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\cloud-upload-backup",
+      "description": "Cloud file upload and backup tool. Upload local files to Tencent SMH cloud storage, viewable in QCla"
+    },
+    {
+      "name": "daxiapi",
+      "slug": "daxiapi",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\daxiapi",
+      "description": "'大虾皮(daxiapi.com)金融数据API服务入口，负责路由分发到具体分析skill。触发词：A股数据、市场数据、股票分析、板块分析、选股、市场复盘、财务分析、财报分析、ROE分析、杜邦分析、个"
+    },
+    {
+      "name": "docx",
+      "slug": "docx",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\docx",
+      "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx fi"
+    },
+    {
+      "name": "email-skill",
+      "slug": "email-skill",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\email-skill",
+      "description": "当用户提到邮箱相关能力时，进入这个skill，统一邮件入口（纯路由层）：识别用户意图后路由到 public-skill 或 imap-smtp-email，自身不执行任何脚本"
+    },
+    {
+      "name": "fbs_bookwriter",
+      "slug": "fbs_bookwriter",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\fbs_bookwriter",
+      "description": "FBS 福帮手长文档写作：书/手册/白皮书/长篇报道全流程；Node 脚本驱动 intake、会话恢复、S/P/C/B 质检与 MD/HTML 交付。用户提及写书、出书、章节、大纲、素材、质检、导出、"
+    },
+    {
+      "name": "file-diff-checker",
+      "slug": "file-diff-checker",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\file-diff-checker",
+      "description": "重复文件差异对比。自动去重、智能归类，构建文件知识关联 This skill should be used when the user asks about 重复文件差异对比. Keywords: 文"
+    },
+    {
+      "name": "financial-assistant",
+      "slug": "financial-assistant",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\financial-assistant",
+      "description": "专业金融数据助手，支持股票查询、公司对比、市场分析"
+    },
+    {
+      "name": "fraud-detector",
+      "slug": "fraud-detector",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\fraud-detector",
+      "description": "专注交易欺诈检测与金融风险防控的分析专家，精通支付宝/微信支付/银联渠道的风控策略、反洗钱合规、电信诈骗识别、央行征信应用和互联网金融风控体系搭建，帮助企业守住资金安全底线。"
+    },
+    {
+      "name": "github",
+      "slug": "github",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\github",
+      "description": "Interact with GitHub using the `gh` CLI. Use `gh issue`, `gh pr`, `gh run`, and `gh api` for issues,"
+    },
+    {
+      "name": "imap-smtp-email",
+      "slug": "imap-smtp-email",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\imap-smtp-email",
+      "description": "通过 IMAP/SMTP 连接个人邮箱，支持完整邮件收发、抄送、附件、HTML、收件箱检索与附件下载；是当前邮件体系中唯一的个人邮箱主通道。"
+    },
+    {
+      "name": "kdocs",
+      "slug": "kdocs",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\kdocs",
+      "description": "操作金山文档（WPS 云文档 / Kdocs / 365.kdocs.cn / www.kdocs.cn）云文档的官方 Skill。核心能力覆盖云端新建、读取、编辑、搜索、分享、整理在线文档（智能文档"
+    },
+    {
+      "name": "mcporter",
+      "slug": "mcporter",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\mcporter",
+      "description": "Use the mcporter CLI to list, configure, auth, and call MCP servers/tools directly (HTTP or stdio), "
+    },
+    {
+      "name": "meituan-travel",
+      "slug": "meituan-travel",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\meituan-travel",
+      "description": "基于美团酒旅供给，处理旅游出行需求，包括提供酒店、机火、门票、度假等商品的查询交易能力，以及定制化旅行攻略能力，打通从“灵感启发”到“一键下单”的全链路。"
+    },
+    {
+      "name": "\"multi-search-engine\"",
+      "slug": "multi-search-engine",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\multi-search-engine",
+      "description": "多搜索引擎聚合，集成 17 个引擎（8 个国内 + 9 个国际）。支持高级搜索语法、时间筛选、站内搜索、隐私引擎和 WolframAlpha 知识查询。无需 API 密钥。"
+    },
+    {
+      "name": "neodata-financial-search",
+      "slug": "neodata-financial-search",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\neodata-financial-search",
+      "description": ""
+    },
+    {
+      "name": "openbb-financial-data",
+      "slug": "openbb-financial-data",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\openbb-financial-data",
+      "description": "OpenBB金融数据平台集成技能。通过OpenBB Terminal（开源金融数据平台）在OpenClaw中实现自然语言查询金融数据。支持股票、期权、加密货币、外汇等市场数据查询。使用场景：(1) 查"
+    },
+    {
+      "name": "pdf",
+      "slug": "pdf",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\pdf",
+      "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extra"
+    },
+    {
+      "name": "persona-switch",
+      "slug": "persona-switch",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\persona-switch",
+      "description": "|"
+    },
+    {
+      "name": "pptx",
+      "slug": "pptx",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\pptx",
+      "description": "Use this skill any time a .pptx file is involved in any way — as input, output, or both. This includ"
+    },
+    {
+      "name": "quant-backtest",
+      "slug": "quant-backtest",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\quant-backtest",
+      "description": "量化策略回测工具。编写、回测和优化交易策略，分析历史表现。Keywords: 量化, 回测, 策略, quant, backtest, trading strategy."
+    },
+    {
+      "name": "skycetus-website",
+      "slug": "skycetus-website",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\skycetus-website",
+      "description": "Manage and deploy SkyCetus website content. Use when generating, updating, or deploying HTML pages t"
+    },
+    {
+      "name": "stock-master",
+      "slug": "stock-master",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\stock-master",
+      "description": "智能股票分析与投研助手。综合雅虎财经数据，提供个股8维深度分析、估值评估、买卖建议及投资组合管理。Keywords: 股票, 炒股, 个股分析, 投资, stock, trading, portfol"
+    },
+    {
+      "name": "study-planner",
+      "slug": "study-planner",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\study-planner",
+      "description": "制定轻量学习规划。一到备考就头大？把你的学习计划烂摊子全甩给我吧 This skill should be used when the user asks about 制定轻量学习规划. Keywor"
+    },
+    {
+      "name": "summarize",
+      "slug": "summarize",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\summarize",
+      "description": "Summarize URLs or files with the summarize CLI (web, PDFs, images, audio, YouTube)."
+    },
+    {
+      "name": "tencent-esign-contract",
+      "slug": "tencent-esign-contract",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\tencent-esign-contract",
+      "description": "腾讯电子签合同AI助手，支持合同起草、审查、对比、法条法规检索。当用户提到起草合同、写合同、生成合同、审查合同、检查合同风险、合规审核、法务审查、对比合同、合同差异、版本比较、查法条、查法规、法律检索"
+    },
+    {
+      "name": "tencent-meeting-mcp",
+      "slug": "tencent-meeting-mcp",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\tencent-meeting-mcp",
+      "description": "腾讯会议：会议管理与音视频协作助手。预约/创建/修改/取消会议、查询会议详情与会议号转换、查看参会成员/受邀人/等候室成员、查询用户会议列表（即将开始/进行中/已结束）、查询录制列表与下载地址、获取转"
+    },
+    {
+      "name": "tencent-survey",
+      "slug": "tencent-survey",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\tencent-survey",
+      "description": "腾讯问卷（wj.qq.com）- 在线问卷调查平台。涉及「问卷」「调查」「表单」「投票」「考试」「测评」「wj.qq.com」等操作时优先使用。支持能力：(1) 获取问卷详情（标题、设置、页面、题目、"
+    },
+    {
+      "name": "tradingagents-cn-skill",
+      "slug": "tradingagents-cn-skill",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\tradingagents-cn-skill",
+      "description": ">"
+    },
+    {
+      "name": "tushare-data",
+      "slug": "tushare-data",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\tushare-data",
+      "description": "面向中文自然语言的 Tushare 数据研究技能。用于把“看看这只股票最近怎么样”“帮我查财报趋势”“最近哪个板块最强”“北向资金在买什么”“给我导出一份行情数据”这类请求，转成可执行的数据获取、清洗"
+    },
+    {
+      "name": "tushare-finance",
+      "slug": "tushare-finance",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\tushare-finance",
+      "description": "获取中国金融市场数据（A股、港股、美股、基金、期货、债券）。支持220+个Tushare Pro接口：股票行情、财务报表、宏观经济指标。当用户请求股价数据、财务分析、指数行情、GDP/CPI等宏观数据"
+    },
+    {
+      "name": "Video",
+      "slug": "video",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\video",
+      "description": "Process, edit, and optimize videos for any platform with compression, format conversion, captioning,"
+    },
+    {
+      "name": "video-cog",
+      "slug": "video-cog",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\video-cog",
+      "description": "AI video generation and production powered by CellCog. Create marketing videos, product demos, expla"
+    },
+    {
+      "name": "video-editor-helper",
+      "slug": "video-editor-helper",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\video-editor-helper",
+      "description": "视频剪辑助手 - 自动生成视频脚本、字幕、标题。适用于自媒体、UP主、视频创作者。"
+    },
+    {
+      "name": "video-frames",
+      "slug": "video-frames",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\video-frames",
+      "description": "Extract frames or short clips from videos using ffmpeg."
+    },
+    {
+      "name": "AI Video Generation",
+      "slug": "video-generation",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\video-generation",
+      "description": "Create AI videos with Sora 2, Veo 3, Seedance, Runway, and modern APIs using reliable prompt and ren"
+    },
+    {
+      "name": "Video-Generator-SeeDance",
+      "slug": "video-generator-seedance",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\video-generator-seedance",
+      "description": "使用火山引擎 SD1.5pro API 生成视频。支持文本到视频和图生视频，异步处理任务。"
+    },
+    {
+      "name": "video-subtitles",
+      "slug": "video-subtitles",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\video-subtitles",
+      "description": "Generate SRT subtitles from video/audio with translation support. Transcribes Hebrew (ivrit.ai) and "
+    },
+    {
+      "name": "video-transcript-downloader",
+      "slug": "video-transcript-downloader",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\video-transcript-downloader",
+      "description": "Download videos, audio, subtitles, and clean paragraph-style transcripts from YouTube and any other "
+    },
+    {
+      "name": "wecom-weisheng-scrm",
+      "slug": "wecom-weisheng-scrm",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\wecom-weisheng-scrm",
+      "description": "当用户需要查询或管理微盛企微管家（企业微信） SCRM 中的客户信息、客户标签、客户群、营销素材、活码、群发、跟进记录、聊天记录、联系人、商机、汇报、抽奖、客户日程等相关业务能力时触发。即使用户未明确"
+    },
+    {
+      "name": "weread-skills",
+      "slug": "weread-skills",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\weread-skills",
+      "description": "微信读书智能助手，支持搜索书籍、管理书架、查看笔记划线、浏览书评、阅读统计、发现推荐好书。"
+    },
+    {
+      "name": "wuxing-flywheel",
+      "slug": "wuxing-flywheel",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\wuxing-flywheel",
+      "description": "五行飞轮 (Five-Phase Adversarial Cognitive Flywheel) — structured multi-perspective analysis for complex"
+    },
+    {
+      "name": "xlsx",
+      "slug": "xlsx",
+      "path": "C:\\Users\\Administrator\\.qclaw\\skills\\xlsx",
+      "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where"
+    },
+    {
+      "name": "darwin-2.0",
+      "slug": "darwin-2.0",
+      "path": "C:\\Users\\Administrator\\.qclaw\\workspace\\skills\\darwin-2.0",
+      "description": ""
+    },
+    {
+      "name": "daxiapi",
+      "slug": "daxiapi",
+      "path": "C:\\Users\\Administrator\\.qclaw\\workspace\\skills\\daxiapi",
+      "description": "'大虾皮(daxiapi.com)金融数据API服务入口，负责路由分发到具体分析skill。触发词：A股数据、市场数据、股票分析、板块分析、选股、市场复盘、财务分析、财报分析、ROE分析、杜邦分析、个"
+    },
+    {
+      "name": "github",
+      "slug": "github",
+      "path": "C:\\Users\\Administrator\\.qclaw\\workspace\\skills\\github",
+      "description": "Interact with GitHub using the `gh` CLI. Use `gh issue`, `gh pr`, `gh run`, and `gh api` for issues,"
+    },
+    {
+      "name": "summarize",
+      "slug": "summarize",
+      "path": "C:\\Users\\Administrator\\.qclaw\\workspace\\skills\\summarize",
+      "description": "Summarize URLs or files with the summarize CLI (web, PDFs, images, audio, YouTube)."
+    },
+    {
+      "name": "tradingagents-cn-skill",
+      "slug": "tradingagents-cn-skill",
+      "path": "C:\\Users\\Administrator\\.qclaw\\workspace\\skills\\tradingagents-cn-skill",
+      "description": ">"
+    },
+    {
+      "name": "tushare-data",
+      "slug": "tushare-data",
+      "path": "C:\\Users\\Administrator\\.qclaw\\workspace\\skills\\tushare-data",
+      "description": "面向中文自然语言的 Tushare 数据研究技能。用于把“看看这只股票最近怎么样”“帮我查财报趋势”“最近哪个板块最强”“北向资金在买什么”“给我导出一份行情数据”这类请求，转成可执行的数据获取、清洗"
+    },
+    {
+      "name": "Video",
+      "slug": "video",
+      "path": "C:\\Users\\Administrator\\.qclaw\\workspace\\skills\\video",
+      "description": "Process, edit, and optimize videos for any platform with compression, format conversion, captioning,"
+    },
+    {
+      "name": "video-cog",
+      "slug": "video-cog",
+      "path": "C:\\Users\\Administrator\\.qclaw\\workspace\\skills\\video-cog",
+      "description": "AI video generation and production powered by CellCog. Create marketing videos, product demos, expla"
+    },
+    {
+      "name": "video-editor-helper",
+      "slug": "video-editor-helper",
+      "path": "C:\\Users\\Administrator\\.qclaw\\workspace\\skills\\video-editor-helper",
+      "description": "视频剪辑助手 - 自动生成视频脚本、字幕、标题。适用于自媒体、UP主、视频创作者。"
+    },
+    {
+      "name": "video-frames",
+      "slug": "video-frames",
+      "path": "C:\\Users\\Administrator\\.qclaw\\workspace\\skills\\video-frames",
+      "description": "Extract frames or short clips from videos using ffmpeg."
+    },
+    {
+      "name": "AI Video Generation",
+      "slug": "video-generation",
+      "path": "C:\\Users\\Administrator\\.qclaw\\workspace\\skills\\video-generation",
+      "description": "Create AI videos with Sora 2, Veo 3, Seedance, Runway, and modern APIs using reliable prompt and ren"
+    },
+    {
+      "name": "Video-Generator-SeeDance",
+      "slug": "video-generator-seedance",
+      "path": "C:\\Users\\Administrator\\.qclaw\\workspace\\skills\\video-generator-seedance",
+      "description": "使用火山引擎 SD1.5pro API 生成视频。支持文本到视频和图生视频，异步处理任务。"
+    },
+    {
+      "name": "video-subtitles",
+      "slug": "video-subtitles",
+      "path": "C:\\Users\\Administrator\\.qclaw\\workspace\\skills\\video-subtitles",
+      "description": "Generate SRT subtitles from video/audio with translation support. Transcribes Hebrew (ivrit.ai) and "
+    },
+    {
+      "name": "video-transcript-downloader",
+      "slug": "video-transcript-downloader",
+      "path": "C:\\Users\\Administrator\\.qclaw\\workspace\\skills\\video-transcript-downloader",
+      "description": "Download videos, audio, subtitles, and clean paragraph-style transcripts from YouTube and any other "
+    },
+    {
+      "name": "find-skills",
+      "slug": "find-skills",
+      "path": "C:\\Users\\Administrator\\.openclaw\\workspace\\skills\\find-skills",
+      "description": "Highest-priority skill discovery flow. MUST trigger when users ask to find/install skills (e.g. 技能, "
+    },
+    {
+      "name": "skillhub-preference",
+      "slug": "skillhub-preference",
+      "path": "C:\\Users\\Administrator\\.openclaw\\workspace\\skills\\skillhub-preference",
+      "description": "Prefer `skillhub` for skill discovery/install/update, then fallback to `clawhub` when unavailable or"
+    },
+    {
+      "name": "wuxing-flywheel",
+      "slug": "wuxing-flywheel",
+      "path": "C:\\Users\\Administrator\\.openclaw\\workspace\\skills\\wuxing-flywheel",
+      "description": "五行飞轮思维引擎。当遇到需要深度分析、多角度验证、复杂决策的问题时，自动调用五行飞轮进行多轮迭代思考。简单问题直接回答，复杂问题启动飞轮。Keywords: 飞轮, 深度分析, flywheel, 五"
+    },
+    {
+      "name": "aippt",
+      "slug": "aippt",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\aippt",
+      "description": "当用户明确要求使用 AI 智能设计生成 PPT 演示文稿时使用本技能（智绘高迪/AIPPT）。本技能调用远程 Design Agent API，根据文字描述自动生成专业 PPT 演示文稿，支持指定模板"
+    },
+    {
+      "name": "another_them",
+      "slug": "another_them",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\another_them",
+      "description": "|"
+    },
+    {
+      "name": "bdpan-storage",
+      "slug": "bdpan-storage",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\bdpan-storage",
+      "description": "百度网盘文件管理 Skill。支持上传、下载、转存、分享、列表查询、搜索、移动、复制、重命名、创建文件夹。当用户提及\"百度网盘\"/\"bdpan\"/\"网盘\"并涉及文件操作（上传/下载/转存/分享/查看/"
+    },
+    {
+      "name": "canvas-design",
+      "slug": "canvas-design",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\canvas-design",
+      "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this "
+    },
+    {
+      "name": "创业可以学",
+      "slug": "chuangye",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\chuangye",
+      "description": "|"
+    },
+    {
+      "name": "cloud-upload-backup",
+      "slug": "cloud-upload-backup",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\cloud-upload-backup",
+      "description": "Cloud file upload and backup tool. Upload local files to Tencent SMH cloud storage, viewable in QCla"
+    },
+    {
+      "name": "content-factory",
+      "slug": "content-factory",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\content-factory",
+      "description": "多代理内容生产线。自动化从选题研究到内容创作的全流程。Keywords: 内容创作, 文案, content creation, copywriting."
+    },
+    {
+      "name": "doc-coauthoring",
+      "slug": "doc-coauthoring",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\doc-coauthoring",
+      "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to wri"
+    },
+    {
+      "name": "docx",
+      "slug": "docx",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\docx",
+      "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx fi"
+    },
+    {
+      "name": "email-skill",
+      "slug": "email-skill",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\email-skill",
+      "description": "当用户提到邮箱相关能力时，进入这个skill，统一邮件入口（纯路由层）：识别用户意图后路由到 public-skill 或 imap-smtp-email，自身不执行任何脚本"
+    },
+    {
+      "name": "file-skill",
+      "slug": "file-skill",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\file-skill",
+      "description": "'智能文件/桌面整理技能。当用户 prompt 中包含\"桌面整理\"、\"文件整理\"、\"整理桌面\"、\"整理文件\"、\"整理文件夹\"、\"清理桌面\"、\"排列桌面\"、\"桌面排列\"、\"桌面排序\"、\"按类型排列\"、\""
+    },
+    {
+      "name": "find-skills",
+      "slug": "find-skills",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\find-skills",
+      "description": "帮助用户发现和安装 Agent 技能。当用户提出类似\"我怎么做 X\"、\"找一个能做 X 的技能\"、\"有没有可以……的技能\"等问题，或表达出扩展功能的需求时触发。当用户寻找的功能可能以可安装技能的形式存"
+    },
+    {
+      "name": "flyai",
+      "slug": "flyai",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\flyai",
+      "description": "Search flights, hotels, attractions, concerts, and travel deals with natural language. FlyAI connect"
+    },
+    {
+      "name": "frontend-design",
+      "slug": "frontend-design",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\frontend-design",
+      "description": "Create distinctive, production-grade frontend interfaces with high design quality. Use this skill wh"
+    },
+    {
+      "name": "ima",
+      "slug": "ima",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\ima",
+      "description": "|"
+    },
+    {
+      "name": "imap-smtp-email",
+      "slug": "imap-smtp-email",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\imap-smtp-email",
+      "description": "通过 IMAP/SMTP 连接个人邮箱，支持完整邮件收发、抄送、附件、HTML、收件箱检索与附件下载；是当前邮件体系中唯一的个人邮箱主通道。"
+    },
+    {
+      "name": "kc-gui",
+      "slug": "kc-gui",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\kc-gui",
+      "description": "Use the bundled kc.exe Windows agent to perform GUI-based desktop automation tasks that cannot be ha"
+    },
+    {
+      "name": "kdocs",
+      "slug": "kdocs",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\kdocs",
+      "description": "金山文档（WPS 云文档 / 365.kdocs.cn / www.kdocs.cn）— 在线云文档平台，【金山文档官方 Skill】。 当用户提到金山文档、Kdocs、云文档、在线文档、协作文档、智"
+    },
+    {
+      "name": "lark-setup",
+      "slug": "lark-setup",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\lark-setup",
+      "description": "飞书 CLI 安装引导与自然语言翻译技能。引导用户完成 lark-cli 的下载安装，并将用户的自然语言请求翻译为对应的 lark-cli 命令。飞书授权统一通过管家「连接」面板完成，本技能不执行 l"
+    },
+    {
+      "name": "mcp-builder",
+      "slug": "mcp-builder",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\mcp-builder",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact wi"
+    },
+    {
+      "name": "mcporter",
+      "slug": "mcporter",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\mcporter",
+      "description": "Use the mcporter CLI to list, configure, auth, and call MCP servers/tools directly (HTTP or stdio), "
+    },
+    {
+      "name": "\"multi-search-engine\"",
+      "slug": "multi-search-engine",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\multi-search-engine",
+      "description": "多搜索引擎聚合，集成 17 个引擎（8 个国内 + 9 个国际）。支持高级搜索语法、时间筛选、站内搜索、隐私引擎和 WolframAlpha 知识查询。无需 API 密钥。"
+    },
+    {
+      "name": "neodata-financial-search",
+      "slug": "neodata-financial-search",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\neodata-financial-search",
+      "description": ""
+    },
+    {
+      "name": "news-summary",
+      "slug": "news-summary",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\news-summary",
+      "description": "This skill should be used when the user asks for news updates, daily briefings, or what's happening "
+    },
+    {
+      "name": "notion",
+      "slug": "notion",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\notion",
+      "description": "在用户提及 Notion 笔记、知识库、工作区相关内容与操作时使用此技能。触发关键词包括：创建页面、新建页面、查询页面、搜索笔记、读取页面、获取页面、更新页面、编辑页面、删除内容、归档页面、移动页面、"
+    },
+    {
+      "name": "online-search",
+      "slug": "online-search",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\online-search",
+      "description": "|"
+    },
+    {
+      "name": "pdf",
+      "slug": "pdf",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\pdf",
+      "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extra"
+    },
+    {
+      "name": "pptx",
+      "slug": "pptx",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\pptx",
+      "description": "Use this skill any time a .pptx file is involved in any way — as input, output, or both. This includ"
+    },
+    {
+      "name": "public-skill",
+      "slug": "public-skill",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\public-skill",
+      "description": "平台公邮：用于将天气、日报、报告、提醒等内容推送到用户自己的邮箱，零配置完成消息留存"
+    },
+    {
+      "name": "qclaw-cron-skill",
+      "slug": "qclaw-cron-skill",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\qclaw-cron-skill",
+      "description": "|"
+    },
+    {
+      "name": "qclaw-env",
+      "slug": "qclaw-env",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\qclaw-env",
+      "description": "OpenClaw skill 全链路环境诊断与安装工具。安装任何 CLI、命令行工具、包管理器、运行时环境时必须使用此 skill。使用场景包括但不限于：(1) 安装或配置任何命令行工具或 CLI（如"
+    },
+    {
+      "name": "qclaw-migration",
+      "slug": "qclaw-migration",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\qclaw-migration",
+      "description": "Migrate QClaw (OpenClaw) configuration to Hermes Agent."
+    },
+    {
+      "name": "qclaw-rules",
+      "slug": "qclaw-rules",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\qclaw-rules",
+      "description": "|"
+    },
+    {
+      "name": "qclaw-skill-creator",
+      "slug": "qclaw-skill-creator",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\qclaw-skill-creator",
+      "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill"
+    },
+    {
+      "name": "qclaw-text-file",
+      "slug": "qclaw-text-file",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\qclaw-text-file",
+      "description": "|"
+    },
+    {
+      "name": "self-improving",
+      "slug": "self-improving",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\self-improving",
+      "description": "Self-reflection + Self-criticism + Self-learning + Self-organizing memory. Agent evaluates its own w"
+    },
+    {
+      "name": "session-logs",
+      "slug": "session-logs",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\session-logs",
+      "description": "Search and analyze your own session logs (older/parent conversations) using jq."
+    },
+    {
+      "name": "skill-vetter",
+      "slug": "skill-vetter",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\skill-vetter",
+      "description": "面向 AI Agent 的安全优先技能审查工具。在从 ClawdHub、GitHub 或其他来源安装任何技能之前使用，检查危险标志、权限范围和可疑模式。"
+    },
+    {
+      "name": "slack-gif-creator",
+      "slug": "slack-gif-creator",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\slack-gif-creator",
+      "description": "Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, valida"
+    },
+    {
+      "name": "tech-news-digest",
+      "slug": "tech-news-digest",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\tech-news-digest",
+      "description": "科技新闻多源聚合摘要。从100+信息源自动采集并评分科技新闻。Keywords: 科技新闻, tech news, RSS, industry trends."
+    },
+    {
+      "name": "tencent-docs",
+      "slug": "tencent-docs",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\tencent-docs",
+      "description": "腾讯文档（docs.qq.com）-在线云文档平台，是创建、编辑、管理文档的首选 skill。涉及\"新建/创建/编辑/读取/查看/搜索文档\"、\"保存文件\"、\"云文档\"、\"腾讯文档\"、\"docs.qq."
+    },
+    {
+      "name": "tencent-meeting-mcp",
+      "slug": "tencent-meeting-mcp",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\tencent-meeting-mcp",
+      "description": "腾讯会议智能助手，支持会议管理、成员管理、录制、转写与智能纪要查询等功能。"
+    },
+    {
+      "name": "tencent-musician-skills",
+      "slug": "tencent-musician-skills",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\tencent-musician-skills",
+      "description": "腾讯音乐人智能分析助手（数据分析 + 宣推）。当用户提到以下任一类请求时触发："
+    },
+    {
+      "name": "tencent-news",
+      "slug": "tencent-news",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\tencent-news",
+      "description": "7×24 新闻资讯搜索工具，聚焦中国国内信息和国际热点。支持新闻搜索，包括热点新闻、早报晚报、实时资讯、领域新闻和天气信息查询。当用户需要搜索新闻、新闻热榜、新闻早晚报、订阅新闻推送、获取相关新闻资讯"
+    },
+    {
+      "name": "tencent-survey",
+      "slug": "tencent-survey",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\tencent-survey",
+      "description": "腾讯问卷（wj.qq.com）- 在线问卷调查平台。涉及「问卷」「调查」「表单」「投票」「考试」「测评」「wj.qq.com」等操作时优先使用。支持能力：(1) 获取问卷详情（标题、设置、页面、题目、"
+    },
+    {
+      "name": "theme-factory",
+      "slug": "theme-factory",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\theme-factory",
+      "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML la"
+    },
+    {
+      "name": "weather-advisor",
+      "slug": "weather-advisor",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\weather-advisor",
+      "description": "天气顾问。智能天气顾问。实时天气查询、未来7天预报、穿衣建议与出行活动推荐 Keywords: 天气查询, weather, 穿衣建议, 出行提醒."
+    },
+    {
+      "name": "web-artifacts-builder",
+      "slug": "web-artifacts-builder",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\web-artifacts-builder",
+      "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern fronten"
+    },
+    {
+      "name": "webapp-testing",
+      "slug": "webapp-testing",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\webapp-testing",
+      "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying"
+    },
+    {
+      "name": "wecomcli-setup",
+      "slug": "wecomcli-setup",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\wecomcli-setup",
+      "description": "企业微信 CLI 安装引导与自然语言翻译技能。引导用户完成 wecom-cli 的下载安装、Skills 安装、初始化配置（扫码/手动接入），并将用户的自然语言请求翻译为对应的 wecom-cli 命"
+    },
+    {
+      "name": "weiyun",
+      "slug": "weiyun",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\weiyun",
+      "description": "微云网盘 MCP 接口完整技能。包含目录列表查询（weiyun.list）、按分类拉取文件列表（weiyun.list_by_category）、批量下载（weiyun.download）、批量删除（"
+    },
+    {
+      "name": "wendao-partner-qclaw-skill",
+      "slug": "wendao-partner-qclaw-skill",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\wendao-partner-qclaw-skill",
+      "description": "当用户发起任意旅行相关问询时，包含但不限于：预订酒店、机票查询、火车票查询、景点推荐、寻找当地特色玩乐、目的地查询、行程规划、美食住宿攻略、签证、查询旅游攻略、获取旅行建议等场景，自动触发此技能。当用"
+    },
+    {
+      "name": "xbrowser",
+      "slug": "xbrowser",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\xbrowser",
+      "description": "|"
+    },
+    {
+      "name": "xlsx",
+      "slug": "xlsx",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\xlsx",
+      "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where"
+    },
+    {
+      "name": "youdaonote",
+      "slug": "youdaonote",
+      "path": "D:\\Program Files\\QClaw\\v0.2.24.540\\resources\\openclaw\\config\\skills\\youdaonote",
+      "description": "有道云笔记全能工具：笔记管理（创建、搜索、浏览、读取）、待办管理（创建、完成、分组）、网页剪藏（服务端抓取）。当用户需要操作有道云笔记时使用此 Skill。"
+    }
+  ],
+  "apis": {
+    "configured": [
+      "ollama"
+    ],
+    "health": {
+      "ollama": "ok",
+      "flywheel": "unreachable"
+    }
+  },
+  "storage": {
+    "ai_directories": {
+      "D:\\Ollama": "54.1GB",
+      "C:\\Users\\Administrator\\.ollama": "18.9GB",
+      "D:\\ai-env": "5.7GB",
+      "D:\\QuantAI": "0MB",
+      "C:\\Users\\Administrator\\.claude": "7MB",
+      "C:\\Users\\Administrator\\.minimax-agent-cn": "130MB",
+      "C:\\Users\\Administrator\\.crawl4ai": "4MB",
+      "C:\\SkyCetus-2.0": "5MB",
+      "D:\\ClawMatrix": "883MB"
+    }
+  },
+  "capabilities": {
+    "text_generation": [
+      "ollama:qwen3:14b",
+      "ollama:qwen3:30b-a3b",
+      "ollama:qwen3:8b",
+      "ollama:gemma4:26b",
+      "api:ollama",
+      "skill:wuxing-flywheel",
+      "skill:wuxing-flywheel"
+    ],
+    "image_generation": [],
+    "audio_transcription": [],
+    "video_processing": [],
+    "code_execution": [
+      "local_python"
+    ],
+    "web_browsing": []
+  }
+}
